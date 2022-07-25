@@ -1,0 +1,1 @@
+This is a guide for how to moderate a server using **Cyberfox**.<br />
